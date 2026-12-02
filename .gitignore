@@ -25,6 +25,6 @@ bin/
 
 ### VS Code ###
 .vscode/
-
+src/projeto.md
 ### Mac OS ###
 .DS_Store
