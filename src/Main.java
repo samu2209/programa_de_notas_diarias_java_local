@@ -1,22 +1,14 @@
+import entidades.Menu;
 import entidades.Nota;
+
+import java.util.Scanner;
 
 public class Main {
 
 
     static void main(String[] args) {
-
-
-        Nota novaNota = new Nota() ;
-
-        System.out.println(novaNota.getNome());
-
-        novaNota.adicionarNota("nova nota adicionada");
-
-
-
-
-
-
+        Menu menu = new Menu() ;
+        menu.abrirMenu();
     }
 
 }
